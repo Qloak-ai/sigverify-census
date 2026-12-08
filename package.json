@@ -1,0 +1,27 @@
+{
+  "name": "@qloak/sigverify-census",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dated, read-only sample of Solana mainnet programs that check signatures themselves: through the Ed25519, secp256k1 and secp256r1 precompiles, or with public-key syscalls in their own code.",
+  "license": "MIT",
+  "author": "qloakai <qloakai@qloak-ai.xyz>",
+  "homepage": "https://github.com/Qloak-ai/sigverify-census#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qloak-ai/sigverify-census.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test build/test/*.test.js",
+    "census": "tsc -p tsconfig.json && node build/scripts/census.js",
+    "report": "tsc -p tsconfig.json && node build/scripts/report.js"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "typescript": "5.9.3"
+  }
+}
