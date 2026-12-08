@@ -1,0 +1,54 @@
+{
+  "method": "1.0.0",
+  "date": "2026-12-08",
+  "started": "2026-12-08T19:33:54.150Z",
+  "finished": "2026-12-08T21:57:26.314Z",
+  "rpc": "api.mainnet-beta.solana.com",
+  "requests": 1350,
+  "windows": {
+    "ed25519": {
+      "listed": 20000,
+      "succeeded": 19703,
+      "failed": 297,
+      "sampled": 400,
+      "from": "2026-12-08T18:24:01.000Z",
+      "to": "2026-12-08T19:33:53.000Z",
+      "slots": [
+        479091701,
+        479111333
+      ],
+      "pagesAsked": 20
+    },
+    "secp256k1": {
+      "listed": 5000,
+      "succeeded": 5000,
+      "failed": 0,
+      "sampled": 300,
+      "from": "2024-11-19T04:39:57.000Z",
+      "to": "2026-12-08T19:42:02.000Z",
+      "slots": [
+        302268732,
+        479113607
+      ],
+      "pagesAsked": 5
+    },
+    "secp256r1": {
+      "listed": 642,
+      "succeeded": 642,
+      "failed": 0,
+      "sampled": 300,
+      "from": "2026-12-08T15:08:57.000Z",
+      "to": "2026-12-08T19:48:26.000Z",
+      "slots": [
+        479036935,
+        479115408
+      ],
+      "pagesAsked": 5
+    }
+  },
+  "labels": {
+    "source": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "count": 39
+  },
+  "elfMin": 2
+}

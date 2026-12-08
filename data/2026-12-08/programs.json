@@ -1,0 +1,1088 @@
+[
+  {
+    "program": "11111111111111111111111111111111",
+    "label": "System Program",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "native",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 144,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 100
+      },
+      "secp256k1": {
+        "txs": 4,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 32
+      },
+      "secp256r1": {
+        "txs": 211,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 4
+      }
+    }
+  },
+  {
+    "program": "ComputeBudget111111111111111111111111111111",
+    "label": "Compute Budget Program",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "native",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 369,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      },
+      "secp256k1": {
+        "txs": 47,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      },
+      "secp256r1": {
+        "txs": 14,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "label": "Token Program",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 108600,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 11,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 17
+      },
+      "secp256k1": {
+        "txs": 2,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 7
+      },
+      "secp256r1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 12
+      }
+    }
+  },
+  {
+    "program": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+    "label": "Associated Token Program",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "v2",
+    "binaryBytes": 105032,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 8,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 8
+      },
+      "secp256k1": {
+        "txs": 8,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      },
+      "secp256r1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 6
+      }
+    }
+  },
+  {
+    "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "label": "Token-2022 Program",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 1382016,
+    "pkSyscalls": [
+      "sol_curve_group_op"
+    ],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 2
+      },
+      "secp256k1": {
+        "txs": 2,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 6
+      },
+      "secp256r1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "sa12qbQyuQqEaDcEqEPKmZEGTdzSMaqj87nKRYbE3QE",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 949464,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      },
+      "secp256r1": {
+        "txs": 254,
+        "readsSysvar": 254,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "5mpjDRgoRYRmSnAXZTfB2bBkbpwvRjobXUjb4WYjF225",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 328736,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 239,
+        "innerOnly": 239
+      }
+    }
+  },
+  {
+    "program": "7K3UpbZViPnQDLn2DAM853B9J5GBxd1L1rLHy4KqSmWG",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 260224,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 239,
+        "readsSysvar": 239,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "DoVEsk76QybCEHQGzkvYPWLQu9gzNoZZZt3TPiL597e",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 456272,
+    "pkSyscalls": [
+      "sol_secp256k1_recover"
+    ],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 172,
+        "readsSysvar": 172,
+        "offsetsPoint": 172,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "ExtSgUPtP3JyKUysFw2S5fpL5fWfUPzGUQLd2bTwftXN",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 144656,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 31,
+        "readsSysvar": 31,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "pytd2yyk641x7ak7mkaasSJVXh6YYZnC7wTmtgAyxPt",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 298704,
+    "pkSyscalls": [
+      "sol_secp256k1_recover"
+    ],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 211,
+        "innerOnly": 211
+      }
+    }
+  },
+  {
+    "program": "va1t8sdGkReA6XFgAeZGXmdQoiEtMirwy4ifLv7yGdH",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 292416,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 211,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "worm2ZoG2kUd4vFXhvjh93UUH596ayRfgQ2MgjNMTth",
+    "label": "Wormhole Core Bridge",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 973360,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 44,
+        "readsSysvar": 44,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "XmSwiXQsxSZYKVYbSAkkvQVvdrKo1nwwfvZBPQrLzbU",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 620000,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 11,
+        "readsSysvar": 11,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "HFn8GnPADiny6XqUoWE8uRPPxb29ikn4yTuPa9MF2fWJ",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 10485715,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 24,
+        "readsSysvar": 24,
+        "offsetsPoint": 24,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "JUPVau1tSdENvv7KCwFY6Geer1a442q9mAfmaRXm83g",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 510672,
+    "pkSyscalls": [
+      "sol_curve_validate_point"
+    ],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 15,
+        "readsSysvar": 15,
+        "offsetsPoint": 15,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "vELoC1audYbSYVRXn1vPaV8Axoa9oU6BYmNGZZBDZ1P",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 5247760,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 88,
+        "readsSysvar": 88,
+        "offsetsPoint": 88,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "282Ky34Zw7istbx78GS6h4R5y9vBn2cgGJ79fPZyDLNb",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 328736,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 2,
+        "innerOnly": 2
+      }
+    }
+  },
+  {
+    "program": "61DFfeTKM7trxYcPQCM78bJ794ddZprZpAwAnLiwTpYH",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 468216,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 5,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "8Zp1XzowzW7Q8P7fD1PpS6yt3fMV18BkgBFbgTXf7J44",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "not read",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 1,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "AMsgYtqR3EXKfsz6Rj2cKnrYGwooaSk7BQGeyVBB5yjS",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "ApR7QbouRviwoE6nLL83omE6GdtM6yUJAsuXw5sPDCQV",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 260224,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 2,
+        "readsSysvar": 2,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "ARmavNtb6xs7SpH3geahw434fwTrVw5BSvJf36CAbWKB",
+    "label": "Imperial Armada",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://imperial.space",
+    "loader": "upgradeable",
+    "binaryBytes": 515000,
+    "pkSyscalls": [
+      "sol_curve_validate_point"
+    ],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 15,
+        "readsSysvar": 15,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "BiSoNHVpsVZW2F7rx2eQ59yQwKxzU5NvBcmKshCSUypi",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 252552,
+    "pkSyscalls": [
+      "sol_secp256k1_recover"
+    ],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 1,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "not read",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "DeSetTwWhjZq6Pz9Kfdo1KoS5NqtsM6G8ERbX4SSCSft",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 1636064,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 5,
+        "readsSysvar": 5,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "FRMiX94PWHbndvySq8xyRx185GvPeggUeKaLmZgVdd4",
+    "label": "Fermi v1",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://fermi.trade",
+    "loader": "upgradeable",
+    "binaryBytes": 4155392,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 25,
+        "readsSysvar": 25,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "fs1HenFVUF9atcynPeeu9HxaYGvKJGqdXY3a2kCoDPW",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "not read",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "Gz9o1yxV5kVfyC53fFu7StTVeetPZWa2sohzvxJiLxMP",
+    "label": "Sorare Transfer Proxy Program",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://sorare.com",
+    "loader": "upgradeable",
+    "binaryBytes": 345416,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 25,
+        "readsSysvar": 25,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "HistoryJTGbKQD2mRgLZ3XhqHnN811Qpez8X9kCcGHoa",
+    "label": "Jito Validator History V1",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://jito.network/",
+    "loader": "upgradeable",
+    "binaryBytes": 985888,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 14,
+        "readsSysvar": 14,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 2892224,
+    "pkSyscalls": [
+      "sol_secp256k1_recover"
+    ],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "jupeiUmn818Jg1ekPURTpr4mFo29p46vygyykFJ3wZC",
+    "label": "Jupiter Lend Liquidity",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://jup.ag/lend",
+    "loader": "upgradeable",
+    "binaryBytes": 791164,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 5
+      }
+    }
+  },
+  {
+    "program": "jupgfSgfuAXv4B6R2Uxu85Z1qdzgju79s6MfZekN6XS",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 356732,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 5,
+        "readsSysvar": 5,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "LazorjRFNavitUaBu5m3WaNPjU1maipvSW2rZfAFAKi",
+    "label": "LazorKit Smart Wallet",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://lazorkit.com",
+    "loader": "upgradeable",
+    "binaryBytes": 137904,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "Memo4c2pN8afCj432Lb7RMVKi9PbQnnW7ewFFaV3oAH",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 2304,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 6
+      }
+    }
+  },
+  {
+    "program": "swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB",
+    "label": "Swig",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://onswig.com",
+    "loader": "upgradeable",
+    "binaryBytes": 450488,
+    "pkSyscalls": [
+      "sol_curve_group_op",
+      "sol_secp256k1_recover"
+    ],
+    "perPrecompile": {
+      "secp256r1": {
+        "txs": 3,
+        "readsSysvar": 3,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb",
+    "label": "Wormhole Token Bridge",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "not read",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "XzTT4XB8m7sLD2xi6snefSasaswsKCxx5Tifjondogm",
+    "label": "Ondo Global Markets Program",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://ondo.finance",
+    "loader": "upgradeable",
+    "binaryBytes": 1462824,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "secp256k1": {
+        "txs": 8,
+        "readsSysvar": 8,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "BGUMAp9Gq7iTEuizy4pqaxsTyUCBK68MDfK752saRPUY",
+    "label": "Mpl Bubblegum",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://metaplex.com",
+    "loader": "upgradeable",
+    "binaryBytes": 1349808,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 25
+      }
+    }
+  },
+  {
+    "program": "jup3YeL8QhtSx1e253b2FDvsMNC87fDrgQZivbrndc9",
+    "label": "Jupiter Lend Lending",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://jup.ag/lend",
+    "loader": "upgradeable",
+    "binaryBytes": 660660,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 15,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "mcmt6YrQEMKw8Mw43FmpRLmf7BqRnFMKmAcbxE3xkAW",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 2179480,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 25
+      }
+    }
+  },
+  {
+    "program": "mnoopTCrg4p8ry25e4bcWA9XZjbNjMTfgYVGGEdRsf3",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 19152,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 25
+      }
+    }
+  },
+  {
+    "program": "PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu",
+    "label": "Perpetuals",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://github.com/jup-ag/perpetuals",
+    "loader": "upgradeable",
+    "binaryBytes": 10485715,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 35,
+        "readsSysvar": 2,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "7pz2QJ8RV11pKiKGmCFRonqFnz8UEj7ZJrFdKUA5K1Cp",
+    "label": "Collateral Program",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://www.rain.xyz/",
+    "loader": "upgradeable",
+    "binaryBytes": 1005680,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "99vQwtBwYtrqqD9YSXbdum3KBdxPAVxYTaQ3cfnJSrN2",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 394576,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 3,
+        "readsSysvar": 3,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "9ExbZjAapQww1vfcisDmrngPinHTEfpjYRWMunJgcKaA",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 784800,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 2,
+        "readsSysvar": 2,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "Dyrwu4F6EhXNjuzsMwxGPBXzYb1EEUo74bTzzofzVMjo",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 1048576,
+    "pkSyscalls": [
+      "sol_curve_validate_point"
+    ],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 2,
+        "readsSysvar": 2,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+    "label": "Memo Program",
+    "labelSource": "https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts",
+    "projectUrl": null,
+    "loader": "v2",
+    "binaryBytes": 74800,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 1,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 3
+      }
+    }
+  },
+  {
+    "program": "ownitRR2j8bSNAXdgsMFSzjCe2g1V5ECDHg6ZmkYY2E",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 207688,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "PCKjSaQaZb3AcmjTcb2fcLanh9Mky9ZvuaKqTBxsqWE",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 1342576,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 1,
+        "readsSysvar": 1,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "pyt2F414BA6dPttK6RddPZUdHfapoBN24GL5wbrPCou",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "not read",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "rec2HHDDnjLfj4kE7VyEtFA1HPGQLK33259532cRyHp",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "not read",
+    "binaryBytes": null,
+    "pkSyscalls": null,
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 0,
+        "readsSysvar": 0,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 1
+      }
+    }
+  },
+  {
+    "program": "sCanpzodQ7MEC7mpi7ehMtYEkbindzjJQE3JQMAo7fR",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 436456,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 3,
+        "readsSysvar": 3,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "tuktukUrfhXT6ZT77QTU8RQtvgL967uRuVagWF57zVA",
+    "label": null,
+    "labelSource": null,
+    "projectUrl": null,
+    "loader": "upgradeable",
+    "binaryBytes": 725024,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 4,
+        "readsSysvar": 4,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  },
+  {
+    "program": "xHLiWZQ6dPaw64JtygL1HkqPCRNBWKmmWwLUFv5PyKR",
+    "label": "Olive Options",
+    "labelSource": "security.txt in the program's own binary (self-declared)",
+    "projectUrl": "https://olive.ag",
+    "loader": "upgradeable",
+    "binaryBytes": 1245576,
+    "pkSyscalls": [],
+    "perPrecompile": {
+      "ed25519": {
+        "txs": 4,
+        "readsSysvar": 4,
+        "offsetsPoint": 0,
+        "innerReadsSysvar": 0,
+        "innerOnly": 0
+      }
+    }
+  }
+]

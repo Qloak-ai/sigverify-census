@@ -1,0 +1,56 @@
+program,label,label_source,loader,binary_bytes,pk_syscalls,ed25519_txs,ed25519_reads_sysvar,ed25519_offsets_point,ed25519_inner_reads_sysvar,ed25519_inner_only,secp256k1_txs,secp256k1_reads_sysvar,secp256k1_offsets_point,secp256k1_inner_reads_sysvar,secp256k1_inner_only,secp256r1_txs,secp256r1_reads_sysvar,secp256r1_offsets_point,secp256r1_inner_reads_sysvar,secp256r1_inner_only
+11111111111111111111111111111111,System Program,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,native,,,144,0,0,0,100,4,0,0,0,32,211,0,0,0,4
+ComputeBudget111111111111111111111111111111,Compute Budget Program,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,native,,,369,0,0,0,0,47,0,0,0,0,14,0,0,0,0
+TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA,Token Program,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,upgradeable,108600,,11,0,0,0,17,2,0,0,0,7,0,0,0,0,12
+ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL,Associated Token Program,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,v2,105032,,8,0,0,0,8,8,0,0,0,0,0,0,0,0,6
+TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb,Token-2022 Program,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,upgradeable,1382016,sol_curve_group_op,0,0,0,0,2,2,0,0,0,6,0,0,0,0,1
+sa12qbQyuQqEaDcEqEPKmZEGTdzSMaqj87nKRYbE3QE,,,upgradeable,949464,,1,1,0,0,0,0,0,0,0,0,254,254,0,0,0
+5mpjDRgoRYRmSnAXZTfB2bBkbpwvRjobXUjb4WYjF225,,,upgradeable,328736,,0,0,0,0,0,0,0,0,239,239,0,0,0,0,0
+7K3UpbZViPnQDLn2DAM853B9J5GBxd1L1rLHy4KqSmWG,,,upgradeable,260224,,0,0,0,0,0,239,239,0,0,0,0,0,0,0,0
+DoVEsk76QybCEHQGzkvYPWLQu9gzNoZZZt3TPiL597e,,,upgradeable,456272,sol_secp256k1_recover,172,172,172,0,0,0,0,0,0,0,0,0,0,0,0
+ExtSgUPtP3JyKUysFw2S5fpL5fWfUPzGUQLd2bTwftXN,,,upgradeable,144656,,0,0,0,0,0,0,0,0,0,0,31,31,0,0,0
+pytd2yyk641x7ak7mkaasSJVXh6YYZnC7wTmtgAyxPt,,,upgradeable,298704,sol_secp256k1_recover,0,0,0,211,211,0,0,0,0,0,0,0,0,0,0
+va1t8sdGkReA6XFgAeZGXmdQoiEtMirwy4ifLv7yGdH,,,upgradeable,292416,,0,0,0,0,0,0,0,0,0,0,211,0,0,0,0
+worm2ZoG2kUd4vFXhvjh93UUH596ayRfgQ2MgjNMTth,Wormhole Core Bridge,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,upgradeable,973360,,0,0,0,0,0,44,44,0,0,0,0,0,0,0,0
+XmSwiXQsxSZYKVYbSAkkvQVvdrKo1nwwfvZBPQrLzbU,,,upgradeable,620000,,0,0,0,0,0,0,0,0,0,0,11,11,0,0,0
+HFn8GnPADiny6XqUoWE8uRPPxb29ikn4yTuPa9MF2fWJ,,,upgradeable,10485715,,24,24,24,0,0,0,0,0,0,0,0,0,0,0,0
+JUPVau1tSdENvv7KCwFY6Geer1a442q9mAfmaRXm83g,,,upgradeable,510672,sol_curve_validate_point,15,15,15,0,0,0,0,0,0,0,0,0,0,0,0
+vELoC1audYbSYVRXn1vPaV8Axoa9oU6BYmNGZZBDZ1P,,,upgradeable,5247760,,88,88,88,0,0,0,0,0,0,0,0,0,0,0,0
+282Ky34Zw7istbx78GS6h4R5y9vBn2cgGJ79fPZyDLNb,,,upgradeable,328736,,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0
+61DFfeTKM7trxYcPQCM78bJ794ddZprZpAwAnLiwTpYH,,,upgradeable,468216,,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0
+8Zp1XzowzW7Q8P7fD1PpS6yt3fMV18BkgBFbgTXf7J44,,,not read,,,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+AMsgYtqR3EXKfsz6Rj2cKnrYGwooaSk7BQGeyVBB5yjS,,,upgradeable,,,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+ApR7QbouRviwoE6nLL83omE6GdtM6yUJAsuXw5sPDCQV,,,upgradeable,260224,,0,0,0,0,0,2,2,0,0,0,0,0,0,0,0
+ARmavNtb6xs7SpH3geahw434fwTrVw5BSvJf36CAbWKB,Imperial Armada,security.txt in the program's own binary (self-declared),upgradeable,515000,sol_curve_validate_point,15,15,0,0,0,0,0,0,0,0,0,0,0,0,0
+BiSoNHVpsVZW2F7rx2eQ59yQwKxzU5NvBcmKshCSUypi,,,upgradeable,252552,sol_secp256k1_recover,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C,,,not read,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+DeSetTwWhjZq6Pz9Kfdo1KoS5NqtsM6G8ERbX4SSCSft,,,upgradeable,1636064,,0,0,0,0,0,5,5,0,0,0,0,0,0,0,0
+FRMiX94PWHbndvySq8xyRx185GvPeggUeKaLmZgVdd4,Fermi v1,security.txt in the program's own binary (self-declared),upgradeable,4155392,,25,25,0,0,0,0,0,0,0,0,0,0,0,0,0
+fs1HenFVUF9atcynPeeu9HxaYGvKJGqdXY3a2kCoDPW,,,not read,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Gz9o1yxV5kVfyC53fFu7StTVeetPZWa2sohzvxJiLxMP,Sorare Transfer Proxy Program,security.txt in the program's own binary (self-declared),upgradeable,345416,,25,25,0,0,0,0,0,0,0,0,0,0,0,0,0
+HistoryJTGbKQD2mRgLZ3XhqHnN811Qpez8X9kCcGHoa,Jito Validator History V1,security.txt in the program's own binary (self-declared),upgradeable,985888,,14,14,0,0,0,0,0,0,0,0,0,0,0,0,0
+JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4,,,upgradeable,2892224,sol_secp256k1_recover,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+jupeiUmn818Jg1ekPURTpr4mFo29p46vygyykFJ3wZC,Jupiter Lend Liquidity,security.txt in the program's own binary (self-declared),upgradeable,791164,,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0
+jupgfSgfuAXv4B6R2Uxu85Z1qdzgju79s6MfZekN6XS,,,upgradeable,356732,,0,0,0,0,0,5,5,0,0,0,0,0,0,0,0
+LazorjRFNavitUaBu5m3WaNPjU1maipvSW2rZfAFAKi,LazorKit Smart Wallet,security.txt in the program's own binary (self-declared),upgradeable,137904,,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+Memo4c2pN8afCj432Lb7RMVKi9PbQnnW7ewFFaV3oAH,,,upgradeable,2304,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6
+swigypWHEksbC64pWKwah1WTeh9JXwx8H1rJHLdbQMB,Swig,security.txt in the program's own binary (self-declared),upgradeable,450488,sol_curve_group_op sol_secp256k1_recover,0,0,0,0,0,0,0,0,0,0,3,3,0,0,0
+wormDTUJ6AWPNvk59vGQbDvGJmqbDTdgWgAqcLBCgUb,Wormhole Token Bridge,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,not read,,,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+XzTT4XB8m7sLD2xi6snefSasaswsKCxx5Tifjondogm,Ondo Global Markets Program,security.txt in the program's own binary (self-declared),upgradeable,1462824,,0,0,0,0,0,8,8,0,0,0,0,0,0,0,0
+BGUMAp9Gq7iTEuizy4pqaxsTyUCBK68MDfK752saRPUY,Mpl Bubblegum,security.txt in the program's own binary (self-declared),upgradeable,1349808,,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0
+jup3YeL8QhtSx1e253b2FDvsMNC87fDrgQZivbrndc9,Jupiter Lend Lending,security.txt in the program's own binary (self-declared),upgradeable,660660,,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+mcmt6YrQEMKw8Mw43FmpRLmf7BqRnFMKmAcbxE3xkAW,,,upgradeable,2179480,,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0
+mnoopTCrg4p8ry25e4bcWA9XZjbNjMTfgYVGGEdRsf3,,,upgradeable,19152,,0,0,0,0,25,0,0,0,0,0,0,0,0,0,0
+PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu,Perpetuals,security.txt in the program's own binary (self-declared),upgradeable,10485715,,35,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+7pz2QJ8RV11pKiKGmCFRonqFnz8UEj7ZJrFdKUA5K1Cp,Collateral Program,security.txt in the program's own binary (self-declared),upgradeable,1005680,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+99vQwtBwYtrqqD9YSXbdum3KBdxPAVxYTaQ3cfnJSrN2,,,upgradeable,394576,,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0
+9ExbZjAapQww1vfcisDmrngPinHTEfpjYRWMunJgcKaA,,,upgradeable,784800,,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+Dyrwu4F6EhXNjuzsMwxGPBXzYb1EEUo74bTzzofzVMjo,,,upgradeable,1048576,sol_curve_validate_point,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr,Memo Program,https://github.com/solana-foundation/explorer/blob/c36a08bf36b6d0b6295cc1c192a769c213aae793/app/utils/programs.ts,v2,74800,,1,0,0,0,3,0,0,0,0,0,0,0,0,0,0
+ownitRR2j8bSNAXdgsMFSzjCe2g1V5ECDHg6ZmkYY2E,,,upgradeable,207688,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+PCKjSaQaZb3AcmjTcb2fcLanh9Mky9ZvuaKqTBxsqWE,,,upgradeable,1342576,,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+pyt2F414BA6dPttK6RddPZUdHfapoBN24GL5wbrPCou,,,not read,,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+rec2HHDDnjLfj4kE7VyEtFA1HPGQLK33259532cRyHp,,,not read,,,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+sCanpzodQ7MEC7mpi7ehMtYEkbindzjJQE3JQMAo7fR,,,upgradeable,436456,,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0
+tuktukUrfhXT6ZT77QTU8RQtvgL967uRuVagWF57zVA,,,upgradeable,725024,,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
+xHLiWZQ6dPaw64JtygL1HkqPCRNBWKmmWwLUFv5PyKR,Olive Options,security.txt in the program's own binary (self-declared),upgradeable,1245576,,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0
