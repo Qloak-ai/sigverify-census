@@ -1,14 +1,29 @@
+<p align="center"><img src=".github/preview.png" alt="sigverify-census" width="100%"></p>
+
 # sigverify-census
 
-A dated, read-only sample of Solana mainnet programs that check signatures themselves: programs that read the result
-of the Ed25519, secp256k1 or secp256r1 precompiles, and programs whose code contains public-key syscalls.
+A dated, read-only sample of Solana mainnet programs that verify signatures on their own, either by reading the
+Ed25519, secp256k1 or secp256r1 precompiles or with public-key syscalls compiled into their code.
 
-Why it matters: every one of these checks rests on an elliptic curve. When Solana adds a post-quantum signature
-path for accounts, these programs will not be covered by it automatically: **they will need their own post-quantum
-path.** This dataset is a starting list of who that concerns. It says nothing about the quality or safety of any
-program listed: all of them use the network's standard, documented signature checks.
+[qloak-ai.xyz](https://qloak-ai.xyz) · [X](https://x.com/qloakai) · [All repos](https://github.com/Qloak-ai)
 
-**A sample, not complete.** See [Limits](#limits) and [METHOD.md](METHOD.md).
+## What it does
+
+- Lists recent transactions that use each signature precompile and samples them through a public RPC, read-only.
+- Finds the programs that read the precompile's result (through the Instructions sysvar, or offsets pointing into
+  their own instruction).
+- Downloads those programs' binaries and scans them for public-key syscalls.
+- Labels programs only from a pinned copy of the Solana Explorer list or their own embedded `security.txt`.
+- Publishes the run as dated data (JSON, CSV, JSONL) plus the tables below.
+
+## Why this list exists
+
+All of these checks rely on elliptic curves. If Solana adds a post-quantum signature path for accounts, programs
+like these will not pick it up for free: **each will need a post-quantum path of its own.** This dataset is a first
+list of who that touches. It makes no judgement about the quality or safety of any program in it; every one of them
+uses the network's standard, documented signature checks.
+
+**This is a sample, not a complete census.** Read [Limits](#status-and-limits) and [METHOD.md](METHOD.md).
 
 ## Results
 
@@ -83,7 +98,7 @@ program ids per category; no wallet addresses).
 Names come only from the Solana Explorer's program list, pinned to a commit, or from the `security.txt` the program
 embeds in its own binary (marked "self-declared"). Unnamed programs stay unlabelled.
 
-## Limits
+## Status and limits
 
 - It sees only programs used next to a precompile in the listed windows. Programs that verify signatures with
   syscalls alone, never next to a precompile, are not found this way.
@@ -92,7 +107,7 @@ embeds in its own binary (marked "self-declared"). Unnamed programs stay unlabel
 - A syscall in a binary may be unused, or serve zero-knowledge proofs rather than signatures.
 - One public RPC endpoint, one day.
 
-## Reproduce
+## Quick start: reproduce a run
 
 Node 20.19 or newer. Read-only; be gentle with public endpoints.
 
@@ -106,6 +121,11 @@ npm run report -- data/<today>             # programs.csv and the tables above
 Options: `--rpc URL`, `--pages 20,5,5` (listing pages per precompile), `--sample 400,300,300` (transactions read),
 `--elf-min 2`, `--label-commit <sha>`.
 
+## How it works
+
+The full method, including the precompile offset parsing, the sysvar readers and the syscall hashes, is in
+[METHOD.md](METHOD.md).
+
 ## License
 
-MIT
+[MIT](LICENSE). Copyright (c) 2026 Qloak.
